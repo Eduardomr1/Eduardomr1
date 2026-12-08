@@ -15,9 +15,16 @@
 
 <br/>
 
-![Clean Architecture](https://img.shields.io/badge/Architecture-Clean%20%7C%20Local--First%20%7C%20Event--Driven-4338CA?style=flat-square)
-![Data Integrity](https://img.shields.io/badge/Engineering-Integridad%20de%20Datos%20%26%20Consistencia%20Transaccional-0F766E?style=flat-square)
-![Concurrency](https://img.shields.io/badge/Systems-Concurrencia%20%26%20Sockets%20TCP-1D4ED8?style=flat-square)
+![.NET 9](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
+![Angular 19](https://img.shields.io/badge/Angular%2019-DD0031?style=flat-square&logo=angular&logoColor=white)
+![React 19](https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Flutter 3](https://img.shields.io/badge/Flutter%203-02569B?style=flat-square&logo=flutter&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
+
+![Clean Architecture](https://img.shields.io/badge/Architecture-Clean%20%7C%20Local--First%20%7C%20Multi--Tenant-4338CA?style=flat-square)
+![Observability](https://img.shields.io/badge/Observability-Prometheus%20%7C%20Grafana%20%7C%20SLO-0F766E?style=flat-square)
 ![Availability](https://img.shields.io/badge/Status-Open%20to%20Software%20Engineering%20Roles-10B981?style=flat-square)
 
 </div>
@@ -26,13 +33,25 @@
 
 ## Perfil de Ingeniería
 
-Trabajo en **ingeniería de software (Software Engineering)** con enfoque **Full-Stack y Móvil** sobre ecosistemas empresariales y de alto rendimiento (**.NET, C#, Blazor, Angular, React, Flutter y SQL Server**, complementado con **TypeScript y Node.js** para motores de red y herramientas sobre compiladores).
+Ingeniero de software **Full-Stack & Mobile** especializado en arquitecturas empresariales de producción con **.NET 9 (C#), ASP.NET Core, Blazor, Angular 19, React 19, Flutter 3 y Microsoft SQL Server**, complementado con **TypeScript y Node.js** para sistemas de red de alto rendimiento y herramientas de análisis estático.
 
-Mi trabajo se centra en la **implementación de lógica de negocio crítica, módulos de telemetría y mecanismos de tolerancia a fallos** desde la capa de datos hasta la interfaz de usuario:
+Mi enfoque combina **arquitectura limpia, integridad transaccional y observabilidad en producción**:
 
-- **Arquitectura resiliente:** Separación estricta de capas (Clean Architecture, puertos y adaptadores), contratos fuertemente tipados y desacoplamiento de infraestructura.
-- **Integridad de datos y consistencia transaccional:** Modelado relacional en SQL Server y PostgreSQL, control de concurrencia optimista, operaciones idempotentes y precisión numérica exacta en flujos financieros.
-- **Optimización de rendimiento y concurrencia:** Programación sobre sockets TCP de baja latencia, estructuras de datos en memoria y sincronización offline determinista en dispositivos móviles.
+- **Arquitectura empresarial y Clean Architecture:** Separación estricta de capas (`Domain`, `Application`, `Infrastructure`, `Api`/`Web`), contratos con `FluentValidation`, errores estandarizados **RFC 7807 (`ProblemDetails`)** y migraciones reproducibles con EF Core + Dapper.
+- **Datos y consistencia transaccional:** SQL Server con transacciones ACID, vistas indexadas, inserciones masivas concurrentes con **Table-Valued Parameters (TVP)**, aislamiento multi-tenant y precisión decimal exacta en flujos financieros.
+- **Tiempo real, Offline-First y Observabilidad:** Streaming en vivo con **SignalR**, detección estadística de anomalías (Z-Score), sincronización móvil **Local-First** (Drift SQLite + resolución de conflictos) e instrumentación **OpenTelemetry + Prometheus/Grafana** con pruebas unitarias, integración y **Playwright E2E**.
+
+---
+
+## Proyectos Estrella (.NET 9 · Web · Móvil · SQL Server)
+
+| Proyecto | Stack Principal | Capacidades Clave de Ingeniería | Estado CI |
+| :--- | :--- | :--- | :---: |
+| **[OpsCore — Enterprise Operations Portal](https://github.com/Eduardomr1/enterprise-operations-portal)** | `.NET 9` · `Blazor` · `EF Core + Dapper` · `SQL Server` · `OpenTelemetry` · `Playwright` | ERP operativo y financiero con JWT + Refresh Token rotation, gobierno de proveedores, pronóstico de burn-rate, políticas de aprobación multinivel, webhooks HMAC (Monday/Wrike), Audit Trail y `/metrics` | [![OpsCore CI](https://github.com/Eduardomr1/enterprise-operations-portal/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/enterprise-operations-portal/actions/workflows/ci.yml) |
+| **[PulseTrack Telemetry Engine](https://github.com/Eduardomr1/pulsetrack-telemetry-engine)** | `.NET 9` · `Worker Services` · `SignalR` · `React 19` · `SQL Server TVP` · `Prometheus/Grafana` | Plataforma de telemetría de APIs y sockets TCP en tiempo real: ingesta concurrente por lotes TVP, SLO / Error-Budget Burn-Rate, ventanas de mantenimiento, detección de anomalías Z-Score, alertas HMAC y exportación CSV | [![PulseTrack CI](https://github.com/Eduardomr1/pulsetrack-telemetry-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/pulsetrack-telemetry-engine/actions/workflows/ci.yml) |
+| **[FieldSync — Flutter Offline Sync Suite](https://github.com/Eduardomr1/flutter-offline-sync-suite)** | `Flutter 3` · `Drift SQLite` · `Riverpod` · `.NET 9` · `SQL Server` · `OpenTelemetry` | App móvil Local-First para operaciones de campo: cola de sincronización offline idempotente, delta pull con tombstones, adjuntos por SHA-256, heartbeat de dispositivos y auditoría de resolución de conflictos | [![FieldSync CI](https://github.com/Eduardomr1/flutter-offline-sync-suite/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/flutter-offline-sync-suite/actions/workflows/ci.yml) |
+| **[FinOpsCore — Cloud Cost Governance Engine](https://github.com/Eduardomr1/cloud-finops-governance-engine)** | `.NET 9` · `Angular 19 (Signals)` · `EF Core + Dapper` · `SQL Server` · `OpenTelemetry` | Plataforma FinOps multi-cloud (AWS, Azure, GCP): ingesta FOCUS/CSV, presupuestos por centro de costos, motor de detección de recursos huérfanos, recomendaciones de ahorro y exportación ejecutiva | [![FinOpsCore CI](https://github.com/Eduardomr1/cloud-finops-governance-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/cloud-finops-governance-engine/actions/workflows/ci.yml) |
+| **[DocIntel — Multi-Tenant Document Intelligence & RAG](https://github.com/Eduardomr1/multitenant-doc-intelligence-rag)** | `.NET 9` · `React 19` · `Hybrid BM25 + Vector RRF` · `SQL Server` · `OpenTelemetry` | Motor RAG multi-tenant con aislamiento estricto (`X-Tenant-Id` + Global Query Filters), chunking semántico, búsqueda híbrida Reciprocal Rank Fusion (RRF) con citas por página y control de cuotas de tokens (`429`) | [![DocIntel CI](https://github.com/Eduardomr1/multitenant-doc-intelligence-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/multitenant-doc-intelligence-rag/actions/workflows/ci.yml) |
 
 ---
 
@@ -40,91 +59,40 @@ Mi trabajo se centra en la **implementación de lógica de negocio crítica, mó
 
 | Área | Stack y Tecnologías | Enfoque Arquitectónico |
 | :--- | :--- | :--- |
-| **Backend & Enterprise** | ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | Clean Architecture, APIs REST/gRPC, concurrencia asíncrona, servicios de alta disponibilidad |
-| **Frontend Web** | ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) | Componentes modulares, gestión de estado reactivo, SSR/SPA, rendimiento en renderizado |
-| **Desarrollo Móvil** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) | Arquitectura Local-First, sincronización offline determinista, animaciones nativas a 60 FPS |
-| **Bases de Datos & Storage** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Redis / RESP2](https://img.shields.io/badge/Redis%20%2F%20RESP2-DC382D?style=flat-square&logo=redis&logoColor=white) ![Drizzle ORM](https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=flat-square&logoColor=black) | T-SQL, integridad referencial, consistencia transaccional, almacenamiento binario y persistencia AOF/RDB |
-| **Infraestructura & Tooling** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![TypeScript AST](https://img.shields.io/badge/TS%20Compiler%20API-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SARIF v2.1.0](https://img.shields.io/badge/OASIS%20SARIF%20v2.1.0-7C3AED?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) | Pipelines CI/CD, análisis estático AST, Code Scanning SARIF, contenedores multi-stage |
+| **Backend & Enterprise** | ![.NET 9](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | Clean Architecture, Worker Services, SignalR, RFC 7807, FluentValidation, concurrencia asíncrona |
+| **Frontend Web** | ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white) ![Angular](https://img.shields.io/badge/Angular%2019-DD0031?style=flat-square&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) | Componentes modulares por features, Angular Signals, dashboards en tiempo real, estado predecible |
+| **Desarrollo Móvil** | ![Flutter](https://img.shields.io/badge/Flutter%203-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![SQLite / Drift](https://img.shields.io/badge/SQLite%20%2F%20Drift-003B57?style=flat-square&logo=sqlite&logoColor=white) | Arquitectura Local-First, sincronización offline determinista, colas Outbox, Riverpod |
+| **Bases de Datos & Storage** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square) ![EF Core](https://img.shields.io/badge/EF%20Core%209-512BD4?style=flat-square) ![Dapper](https://img.shields.io/badge/Dapper-1E293B?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis / RESP2](https://img.shields.io/badge/Redis%20%2F%20RESP2-DC382D?style=flat-square&logo=redis&logoColor=white) | T-SQL idempotente, vistas indexadas, TVP batching, transacciones ACID, persistencia AOF/RDB |
+| **Observabilidad, QA & DevOps** | ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) | Métricas `/metrics`, dashboards aprovisionados, CI/CD automatizado, pruebas Unit + Integration + E2E |
 
 ---
 
-## Proyectos Destacados
+## Sistemas de Bajo Nivel, Compiladores y Tooling
 
-### 1. [PulseTrack](https://github.com/Eduardomr1/pulsetrack) · Plataforma de Telemetría y Observabilidad de APIs en Tiempo Real
-![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-Domain%20%7C%20UseCases%20%7C%20Adapters-4338CA?style=flat-square)
-![Sockets](https://img.shields.io/badge/Telemetr%C3%ADa-DNS%20%7C%20TCP%20%7C%20TLS%20%7C%20TTFB-0EA5E9?style=flat-square)
-![Resilience](https://img.shields.io/badge/Resiliencia-Exponential%20Backoff%20%2B%20Jitter-10B981?style=flat-square)
+Además de la suite empresarial en `.NET 9`, desarrollo motores de red, análisis estático y herramientas CLI:
 
-Plataforma de observabilidad continua y diagnóstico de red diseñada bajo **Clean Architecture**, orientada a la medición granular de disponibilidad y rendimiento en servicios HTTP/gRPC.
-
-- **Telemetría de red a nivel de socket:** Instrumentación detallada por fase de conexión (`DNS Lookup`, `TCP Handshake`, `TLS Negotiation`, `TTFB` y transferencia de payload) con resolución submilisegundo y monitoreo de expiración de certificados SSL/TLS.
-- **Patrones de resiliencia y tolerancia a fallos:** Despacho multicanal de alertas (Slack, Discord y webhooks) con algoritmo de **Exponential Backoff + Full Jitter**, separación entre fallos transitorios (`429`/`5xx`) y permanentes, e histéresis anti-flapping.
-- **Sistemas de alta disponibilidad y SRE:** Motor de Error Budgets multi-ventana, grafo dirigido (DAG) persistido para correlación de causa raíz de incidentes en cascada, simulación de *Blast Radius* y consenso por quórum multirregión.
+- **[RESP Key-Value Storage Engine](https://github.com/Eduardomr1/resp-kv-store):** Motor clave-valor en memoria compatible con protocolo **RESP2** sobre sockets TCP nativos (`35,152 ops/sec` con pipelining, cero dependencias externas, SkipList, Streams, AOF/RDB v11 con CRC64, `MULTI`/`EXEC`/`WATCH` y estructuras probabilísticas).
+- **[Vigía](https://github.com/Eduardomr1/vigia):** CLI de análisis estático sobre la **TypeScript Compiler API (AST)** con emisión de diagnósticos **OASIS SARIF v2.1.0** integrado a GitHub Code Scanning.
+- **[AgentGuard](https://github.com/Eduardomr1/agentguard):** Librería TypeScript, CLI y servidor **MCP (JSON-RPC 2.0)** para auditoría de prompts y salidas de LLMs (inyección de prompts, detección de secretos/PII, validación JSON Schema y salida SARIF).
+- **[Control de Gastos](https://github.com/Eduardomr1/control-de-gastos) & [AgendaCitas](https://github.com/Eduardomr1/agendacitas):** Aplicaciones Local-First y SaaS multi-tenant enfocadas en aritmética exacta en centavos enteros y reservas atómicas anti-colisión.
 
 ---
 
-### 2. [RESP Key-Value Storage Engine](https://github.com/Eduardomr1/resp-kv-store) · Motor en Memoria y Servidor TCP de Alto Rendimiento
-![TCP Sockets](https://img.shields.io/badge/Networking-TCP%20Sockets%20(TCP__NODELAY)-1D4ED8?style=flat-square)
-![Throughput](https://img.shields.io/badge/Throughput-35%2C152%20ops%2Fsec-10B981?style=flat-square)
-![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero%20External%20Deps-3178C6?style=flat-square)
+## Métricas y Garantías de Ingeniería
 
-Motor de base de datos clave-valor en memoria compatible con el protocolo **RESP2** sobre sockets TCP nativos, implementado desde cero con cero dependencias externas.
-
-- **Estructuras de datos avanzadas:** Almacenamiento polimórfico (`Strings`, `Hashes`, `Lists`, `Sets`), **SkipList** probabilística (`p = 0.25`) para Sorted Sets en `O(log N)`, Streams inmutables, Geohash de 52 bits, Bitmaps y estructuras probabilísticas (*HyperLogLog*, *Bloom Filter*, *Count-Min Sketch*, *Cuckoo Filter*, *Top-K HeavyKeeper* y *T-Digest*).
-- **Consistencia transaccional y concurrencia:** Bloques atómicos `MULTI`/`EXEC`/`DISCARD` con control de concurrencia optimista (`WATCH`), colas bloqueantes FIFO asíncronas (`BLPOP`/`BRPOP`, `XREAD BLOCK`) sin bloquear el Event Loop y parser streaming *zero-copy* en buffer circular `O(1)`.
-- **Durabilidad y replicación:** Persistencia dual mediante **AOF** con compactación atómica en segundo plano (`BGREWRITEAOF`), snapshots binarios **RDB v11** con verificación de integridad **CRC64**, replicación primario-réplica (`PSYNC2`) y políticas de evicción de memoria (*LRU*, *Morris LFU*, *Volatile-TTL*).
-
----
-
-### 3. [Vigía](https://github.com/Eduardomr1/vigia) · Motor CLI de Análisis Sintáctico Abstracto (AST) y Estándar SARIF
-![TypeScript Compiler API](https://img.shields.io/badge/Compiler-TypeScript%20AST%20API-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SARIF](https://img.shields.io/badge/Standard-OASIS%20SARIF%20v2.1.0-7C3AED?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/CI%2FCD-GitHub%20Code%20Scanning-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-Herramienta CLI y motor de análisis estático de código construido directamente sobre la **TypeScript Compiler API** para inspección estructural y semántica de bases de código en pipelines de integración continua.
-
-- **Recorrido semántico del AST:** Inspección directa de nodos, grafos de llamadas y expresiones del compilador para detectar promesas asíncronas sin resolución (`await`), captura silenciosa de excepciones, código muerto y referencias cruzadas inválidas con precisión determinista.
-- **Integración nativa con GitHub Actions:** Generación de reportes estructurados bajo el estándar **OASIS SARIF v2.1.0**, publicando diagnósticos directamente en los diffs de Pull Requests mediante GitHub Code Scanning.
-- **Arquitectura extensible de reglas:** Motor desacoplado de reglas estáticas y reportes incrementales optimizados para tiempos de ejecución reducidos en repositorios de gran escala.
-
----
-
-### 4. [Control de Gastos](https://github.com/Eduardomr1/control-de-gastos) · Aplicación Móvil Multiplataforma Local-First
-![Local-First](https://img.shields.io/badge/Architecture-Local--First%20%26%20Offline%20Sync-F59E0B?style=flat-square)
-![60 FPS](https://img.shields.io/badge/Performance-60%20FPS%20Native%20UI-9333EA?style=flat-square)
-![Data Integrity](https://img.shields.io/badge/Finance-Integer%20Cent%20Precision-0F766E?style=flat-square)
-
-Aplicación móvil multiplataforma de gestión financiera diseñada bajo arquitectura **Local-First**, priorizando disponibilidad sin conexión, integridad contable y consumo eficiente de red.
-
-- **Sincronización offline determinista:** Cola de mutaciones FIFO persistida de forma síncrona en almacenamiento local de baja latencia (MMKV + caché SQLite) capaz de sobrevivir cierres abruptos del sistema operativo y reconciliar estado mediante UUIDs idempotentes contra endpoints remotos.
-- **Consumo optimizado de endpoints e integridad de datos:** Reconciliación incremental vía RPC hacia base de datos relacional remota y aritmética exacta en centavos enteros para erradicar errores de redondeo de punto flotante IEEE-754.
-- **Experiencia nativa fluida:** Interacciones a 60 FPS en el hilo nativo y diseño adaptativo resiliente a escalado dinámico de tipografía del sistema.
-
----
-
-### Otros Sistemas de Ingeniería
-
-- **[AgendaCitas](https://github.com/Eduardomr1/agendacitas):** Plataforma SaaS multi-tenant bajo Clean Architecture (`Domain`, `Data`, `Presentation`) con aislamiento de módulos cliente/servidor y motor algorítmico determinista anti-colisión para reservas atómicas.
-- **[AgentGuard](https://github.com/Eduardomr1/agentguard):** Librería TypeScript, CLI y servidor **MCP (JSON-RPC 2.0)** para seguridad en tiempo de ejecución de flujos con LLMs: detección de inyección de prompts, redacción de secretos/PII, validación de esquemas JSON y control de presupuestos de ejecución con salida SARIF.
-
----
-
-## Métricas de Ingeniería
-
-| Dimensión | Métrica / Capacidad Medida | Sistema de Referencia |
+| Dimensión | Capacidad Verificada | Sistemas de Referencia |
 | :--- | :--- | :--- |
-| **Throughput (Pipelining TCP)** | **35,152 ops/sec** (~28 µs/op en lotes de 50,000 comandos) | `RESP Key-Value Engine` |
-| **Throughput (Comandos Unitarios)** | **18,383 ops/sec** (`PING`) · **15,011 ops/sec** (`HSET`) · **14,784 ops/sec** (`GET`) | `RESP Key-Value Engine` |
-| **Telemetría de Red y Latencia** | Resolución submilisegundo por fase (`DNS`, `TCP`, `TLS`, `TTFB`) con cuantiles `P50 / P95 / P99` y `T-Digest` | `PulseTrack` & `RESP Engine` |
-| **Concurrencia y Tolerancia a Fallos** | Control optimista (`WATCH`/OCC), colas bloqueantes FIFO sin bloqueo de Event Loop y *Exponential Backoff + Full Jitter* | `RESP Engine` & `PulseTrack` |
-| **Análisis Estático de Compilador** | Recorrido semántico del AST sobre la *TypeScript Compiler API* con reportes incrementales **OASIS SARIF v2.1.0** | `Vigía` |
-| **Integridad Móvil y Rendimiento UI** | **60 FPS** nativos, persistencia síncrona offline y **0% deriva IEEE-754** (aritmética en centavos) | `Control de Gastos` |
+| **Cobertura y CI/CD** | Suites automatizadas en **GitHub Actions** (`.NET 9`, `Blazor`, `Angular 19`, `React 19 / Vitest`, `Flutter 3`) + **Playwright E2E** | `OpsCore`, `PulseTrack`, `FieldSync`, `FinOpsCore`, `DocIntel` |
+| **Observabilidad de Producción** | Instrumentación **OpenTelemetry** (`/metrics` Prometheus), dashboards **Grafana** aprovisionados, SLO Burn-Rate y alertas **Z-Score** | `PulseTrack`, `OpsCore`, `FieldSync` |
+| **Integridad SQL Server** | Scripts `.sql` **2x idempotentes**, vistas indexadas, transacciones ACID y batching concurrente con **TVP** | `OpsCore`, `PulseTrack`, `FieldSync`, `FinOpsCore` |
+| **Throughput (Pipelining TCP)** | **35,152 ops/sec** (~28 µs/op en lotes de 50,000 comandos) con cero dependencias externas | `RESP Key-Value Engine` |
+| **Análisis Estático y Seguridad** | Recorrido AST en *TypeScript Compiler API* y reportes **OASIS SARIF v2.1.0** para PRs y LLMs | `Vigía` & `AgentGuard` |
 
 ---
 
 ## Contacto Profesional
 
-Disponible para oportunidades como **Software Engineer**, **Full-Stack Developer (.NET / C# / Web)** o **Mobile Engineer (Flutter / Multiplataforma)** en equipos enfocados en arquitectura sólida, rendimiento y escalabilidad.
+Disponible para oportunidades como **Senior Software Engineer**, **Full-Stack Developer (.NET / C# / Blazor / Angular / React)** o **Mobile Engineer (Flutter)** en equipos enfocados en arquitectura limpia, rendimiento y escalabilidad.
 
 - **Email:** [eduardo_maytorenar@outlook.com](mailto:eduardo_maytorenar@outlook.com)
 - **LinkedIn:** [linkedin.com/in/eduardo-maytorena](https://www.linkedin.com/in/eduardo-maytorena)
