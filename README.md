@@ -11,7 +11,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Eduardomr1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Eduardomr1)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eduardo%20Maytorena-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-maytorena)
 [![Portfolio](https://img.shields.io/badge/Portfolio-eduardomr1.github.io-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://eduardomr1.github.io)
-[![Email](https://img.shields.io/badge/Email-Contacto%20Directo-0078D4?style=for-the-badge)](mailto:eduardo_maytorenar@outlook.com)
+[![Email](https://img.shields.io/badge/Email-Direct%20Contact-0078D4?style=for-the-badge)](mailto:eduardo_maytorenar@outlook.com)
 
 <br/>
 
@@ -31,75 +31,75 @@
 
 ---
 
-## Perfil de Ingeniería
+## Engineering Profile
 
-Ingeniero de software **Full-Stack & Mobile** especializado en arquitecturas empresariales de producción con **.NET 9 (C#), ASP.NET Core, Blazor, Angular 19, React 19, Flutter 3 y Microsoft SQL Server**, complementado con **TypeScript y Node.js** para sistemas de red de alto rendimiento y herramientas de análisis estático.
+**Full-Stack & Mobile Software Engineer** specializing in production enterprise architectures with **.NET 9 (C#), ASP.NET Core, Blazor, Angular 19, React 19, Flutter 3, and Microsoft SQL Server**, complemented by **TypeScript and Node.js** for high-throughput network systems and static analysis tooling.
 
-Mi enfoque combina **arquitectura limpia, integridad transaccional y observabilidad en producción**:
+My approach combines **clean architecture, transactional integrity, and production observability**:
 
-- **Arquitectura empresarial y Clean Architecture:** Separación estricta de capas (`Domain`, `Application`, `Infrastructure`, `Api`/`Web`), contratos con `FluentValidation`, errores estandarizados **RFC 7807 (`ProblemDetails`)** y migraciones reproducibles con EF Core + Dapper.
-- **Datos y consistencia transaccional:** SQL Server con transacciones ACID, vistas indexadas, inserciones masivas concurrentes con **Table-Valued Parameters (TVP)**, aislamiento multi-tenant y precisión decimal exacta en flujos financieros.
-- **Tiempo real, Offline-First y Observabilidad:** Streaming en vivo con **SignalR**, detección estadística de anomalías (Z-Score), sincronización móvil **Local-First** (Drift SQLite + resolución de conflictos) e instrumentación **OpenTelemetry + Prometheus/Grafana** con pruebas unitarias, integración y **Playwright E2E**.
+- **Enterprise & Clean Architecture:** Strict layer separation (`Domain`, `Application`, `Infrastructure`, `Api`/`Web`), `FluentValidation` contracts, standardized **RFC 7807 (`ProblemDetails`)** error responses, and reproducible migrations with EF Core + Dapper.
+- **Data & Transactional Integrity:** SQL Server with ACID transactions, indexed views, concurrent bulk ingestion using **Table-Valued Parameters (TVP)**, multi-tenant isolation, and exact decimal precision across financial workflows.
+- **Real-Time, Offline-First & Observability:** Live streaming via **SignalR**, statistical anomaly detection (Z-Score), **Local-First** mobile synchronization (Drift SQLite + conflict resolution), and **OpenTelemetry + Prometheus/Grafana** instrumentation backed by unit, integration, and **Playwright E2E** test suites.
 
 ---
 
-## Proyectos Estrella (.NET 9 · Web · Móvil · SQL Server)
+## Flagship Projects (.NET 9 · Web · Mobile · SQL Server)
 
-| Proyecto | Stack Principal | Capacidades Clave de Ingeniería | Estado CI |
+| Project | Core Stack | Key Engineering Capabilities | CI Status |
 | :--- | :--- | :--- | :---: |
-| **[OpsCore — Enterprise Operations Portal](https://github.com/Eduardomr1/enterprise-operations-portal)** | `.NET 9` · `Blazor` · `EF Core + Dapper` · `SQL Server` · `OpenTelemetry` · `Playwright` | ERP operativo y financiero con JWT + Refresh Token rotation, gobierno de proveedores, pronóstico de burn-rate, políticas de aprobación multinivel, webhooks HMAC (Monday/Wrike), Audit Trail y `/metrics` | [![OpsCore CI](https://github.com/Eduardomr1/enterprise-operations-portal/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/enterprise-operations-portal/actions/workflows/ci.yml) |
-| **[PulseTrack Telemetry Engine](https://github.com/Eduardomr1/pulsetrack-telemetry-engine)** | `.NET 9` · `Worker Services` · `SignalR` · `React 19` · `SQL Server TVP` · `Prometheus/Grafana` | Plataforma de telemetría de APIs y sockets TCP en tiempo real: ingesta concurrente por lotes TVP, SLO / Error-Budget Burn-Rate, ventanas de mantenimiento, detección de anomalías Z-Score, alertas HMAC y exportación CSV | [![PulseTrack CI](https://github.com/Eduardomr1/pulsetrack-telemetry-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/pulsetrack-telemetry-engine/actions/workflows/ci.yml) |
-| **[FieldSync — Flutter Offline Sync Suite](https://github.com/Eduardomr1/flutter-offline-sync-suite)** | `Flutter 3` · `Drift SQLite` · `Riverpod` · `.NET 9` · `SQL Server` · `OpenTelemetry` | App móvil Local-First para operaciones de campo: cola de sincronización offline idempotente, delta pull con tombstones, adjuntos por SHA-256, heartbeat de dispositivos y auditoría de resolución de conflictos | [![FieldSync CI](https://github.com/Eduardomr1/flutter-offline-sync-suite/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/flutter-offline-sync-suite/actions/workflows/ci.yml) |
-| **[FinOpsCore — Cloud Cost Governance Engine](https://github.com/Eduardomr1/cloud-finops-governance-engine)** | `.NET 9` · `Angular 19 (Signals)` · `EF Core + Dapper` · `SQL Server` · `OpenTelemetry` | Plataforma FinOps multi-cloud (AWS, Azure, GCP): ingesta FOCUS/CSV, presupuestos por centro de costos, motor de detección de recursos huérfanos, recomendaciones de ahorro y exportación ejecutiva | [![FinOpsCore CI](https://github.com/Eduardomr1/cloud-finops-governance-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/cloud-finops-governance-engine/actions/workflows/ci.yml) |
-| **[DocIntel — Multi-Tenant Document Intelligence & RAG](https://github.com/Eduardomr1/multitenant-doc-intelligence-rag)** | `.NET 9` · `React 19` · `Hybrid BM25 + Vector RRF` · `SQL Server` · `OpenTelemetry` | Motor RAG multi-tenant con aislamiento estricto (`X-Tenant-Id` + Global Query Filters), chunking semántico, búsqueda híbrida Reciprocal Rank Fusion (RRF) con citas por página y control de cuotas de tokens (`429`) | [![DocIntel CI](https://github.com/Eduardomr1/multitenant-doc-intelligence-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/multitenant-doc-intelligence-rag/actions/workflows/ci.yml) |
+| **[OpsCore — Enterprise Operations Portal](https://github.com/Eduardomr1/enterprise-operations-portal)** | `.NET 9` · `Blazor` · `EF Core + Dapper` · `SQL Server` · `OpenTelemetry` · `Playwright` | Operational & financial ERP featuring JWT + Refresh Token rotation, vendor governance, burn-rate forecasting, multi-level approval policies, HMAC webhooks (Monday/Wrike), Audit Trail, and `/metrics` | [![OpsCore CI](https://github.com/Eduardomr1/enterprise-operations-portal/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/enterprise-operations-portal/actions/workflows/ci.yml) |
+| **[PulseTrack Telemetry Engine](https://github.com/Eduardomr1/pulsetrack-telemetry-engine)** | `.NET 9` · `Worker Services` · `SignalR` · `React 19` · `SQL Server TVP` · `Prometheus/Grafana` | Real-time API and TCP socket telemetry platform: concurrent TVP batch ingestion, SLO / Error-Budget Burn-Rate tracking, maintenance windows, Z-Score anomaly detection, HMAC alerts, and CSV export | [![PulseTrack CI](https://github.com/Eduardomr1/pulsetrack-telemetry-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/pulsetrack-telemetry-engine/actions/workflows/ci.yml) |
+| **[FieldSync — Flutter Offline Sync Suite](https://github.com/Eduardomr1/flutter-offline-sync-suite)** | `Flutter 3` · `Drift SQLite` · `Riverpod` · `.NET 9` · `SQL Server` · `OpenTelemetry` | Local-First mobile app for field operations: idempotent offline sync queue, delta pull with tombstones, SHA-256 attachment verification, device heartbeat, and conflict-resolution audit log | [![FieldSync CI](https://github.com/Eduardomr1/flutter-offline-sync-suite/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/flutter-offline-sync-suite/actions/workflows/ci.yml) |
+| **[FinOpsCore — Cloud Cost Governance Engine](https://github.com/Eduardomr1/cloud-finops-governance-engine)** | `.NET 9` · `Angular 19 (Signals)` · `EF Core + Dapper` · `SQL Server` · `OpenTelemetry` | Multi-cloud FinOps platform (AWS, Azure, GCP): FOCUS/CSV ingestion, cost-center budgets, orphaned resource detection engine, savings recommendations, and executive exports | [![FinOpsCore CI](https://github.com/Eduardomr1/cloud-finops-governance-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/cloud-finops-governance-engine/actions/workflows/ci.yml) |
+| **[DocIntel — Multi-Tenant Document Intelligence & RAG](https://github.com/Eduardomr1/multitenant-doc-intelligence-rag)** | `.NET 9` · `React 19` · `Hybrid BM25 + Vector RRF` · `SQL Server` · `OpenTelemetry` | Multi-tenant RAG engine with strict isolation (`X-Tenant-Id` + Global Query Filters), semantic chunking, Reciprocal Rank Fusion (RRF) hybrid search with page-level citations, and token quota enforcement (`429`) | [![DocIntel CI](https://github.com/Eduardomr1/multitenant-doc-intelligence-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/Eduardomr1/multitenant-doc-intelligence-rag/actions/workflows/ci.yml) |
 
 ---
 
-## Tecnologías Clave
+## Core Technologies
 
-| Área | Stack y Tecnologías | Enfoque Arquitectónico |
+| Domain | Stack & Technologies | Architectural Focus |
 | :--- | :--- | :--- |
-| **Backend & Enterprise** | ![.NET 9](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | Clean Architecture, Worker Services, SignalR, RFC 7807, FluentValidation, concurrencia asíncrona |
-| **Frontend Web** | ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white) ![Angular](https://img.shields.io/badge/Angular%2019-DD0031?style=flat-square&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) | Componentes modulares por features, Angular Signals, dashboards en tiempo real, estado predecible |
-| **Desarrollo Móvil** | ![Flutter](https://img.shields.io/badge/Flutter%203-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![SQLite / Drift](https://img.shields.io/badge/SQLite%20%2F%20Drift-003B57?style=flat-square&logo=sqlite&logoColor=white) | Arquitectura Local-First, sincronización offline determinista, colas Outbox, Riverpod |
-| **Bases de Datos & Storage** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square) ![EF Core](https://img.shields.io/badge/EF%20Core%209-512BD4?style=flat-square) ![Dapper](https://img.shields.io/badge/Dapper-1E293B?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis / RESP2](https://img.shields.io/badge/Redis%20%2F%20RESP2-DC382D?style=flat-square&logo=redis&logoColor=white) | T-SQL idempotente, vistas indexadas, TVP batching, transacciones ACID, persistencia AOF/RDB |
-| **Observabilidad, QA & DevOps** | ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) | Métricas `/metrics`, dashboards aprovisionados, CI/CD automatizado, pruebas Unit + Integration + E2E |
+| **Backend & Enterprise** | ![.NET 9](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | Clean Architecture, Worker Services, SignalR, RFC 7807, FluentValidation, asynchronous concurrency |
+| **Web Frontend** | ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white) ![Angular](https://img.shields.io/badge/Angular%2019-DD0031?style=flat-square&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) | Feature-based modular components, Angular Signals, real-time dashboards, predictable state management |
+| **Mobile Engineering** | ![Flutter](https://img.shields.io/badge/Flutter%203-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![SQLite / Drift](https://img.shields.io/badge/SQLite%20%2F%20Drift-003B57?style=flat-square&logo=sqlite&logoColor=white) | Local-First architecture, deterministic offline synchronization, Outbox queues, Riverpod |
+| **Databases & Storage** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square) ![EF Core](https://img.shields.io/badge/EF%20Core%209-512BD4?style=flat-square) ![Dapper](https://img.shields.io/badge/Dapper-1E293B?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis / RESP2](https://img.shields.io/badge/Redis%20%2F%20RESP2-DC382D?style=flat-square&logo=redis&logoColor=white) | Idempotent T-SQL, indexed views, TVP batching, ACID transactions, AOF/RDB persistence |
+| **Observability, QA & DevOps** | ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) | `/metrics` endpoints, provisioned dashboards, automated CI/CD, Unit + Integration + E2E testing |
 
 ---
 
-## Sistemas de Bajo Nivel, Compiladores y Tooling
+## Low-Level Systems, Compilers & Tooling
 
-Además de la suite empresarial en `.NET 9`, desarrollo motores de red, análisis estático y herramientas CLI:
+Beyond the `.NET 9` enterprise suite, I build network engines, static analyzers, and developer CLI tools:
 
-- **[RESP Key-Value Storage Engine](https://github.com/Eduardomr1/resp-kv-store):** Motor clave-valor en memoria compatible con protocolo **RESP2** sobre sockets TCP nativos (`35,152 ops/sec` con pipelining, cero dependencias externas, SkipList, Streams, AOF/RDB v11 con CRC64, `MULTI`/`EXEC`/`WATCH` y estructuras probabilísticas).
-- **[Vigía](https://github.com/Eduardomr1/vigia):** CLI de análisis estático sobre la **TypeScript Compiler API (AST)** con emisión de diagnósticos **OASIS SARIF v2.1.0** integrado a GitHub Code Scanning.
-- **[AgentGuard](https://github.com/Eduardomr1/agentguard):** Librería TypeScript, CLI y servidor **MCP (JSON-RPC 2.0)** para auditoría de prompts y salidas de LLMs (inyección de prompts, detección de secretos/PII, validación JSON Schema y salida SARIF).
-- **[Control de Gastos](https://github.com/Eduardomr1/control-de-gastos) & [AgendaCitas](https://github.com/Eduardomr1/agendacitas):** Aplicaciones Local-First y SaaS multi-tenant enfocadas en aritmética exacta en centavos enteros y reservas atómicas anti-colisión.
+- **[RESP Key-Value Storage Engine](https://github.com/Eduardomr1/resp-kv-store):** In-memory key-value engine compatible with the **RESP2** protocol over native TCP sockets (`35,152 ops/sec` pipelined, zero external dependencies, SkipList, Streams, AOF/RDB v11 with CRC64, `MULTI`/`EXEC`/`WATCH`, and probabilistic data structures).
+- **[Vigía](https://github.com/Eduardomr1/vigia):** Static analysis CLI built on the **TypeScript Compiler API (AST)** emitting **OASIS SARIF v2.1.0** diagnostics integrated with GitHub Code Scanning.
+- **[AgentGuard](https://github.com/Eduardomr1/agentguard):** TypeScript library, CLI, and **MCP (JSON-RPC 2.0)** server for auditing LLM prompts and outputs (prompt injection detection, secrets/PII scanning, JSON Schema validation, and SARIF reporting).
+- **[Control de Gastos (Expense Tracker)](https://github.com/Eduardomr1/control-de-gastos) & [AgendaCitas (Appointment Scheduler)](https://github.com/Eduardomr1/agendacitas):** Local-First and multi-tenant SaaS applications focused on exact integer-cent financial arithmetic and atomic collision-free scheduling.
 
 ---
 
-## Métricas y Garantías de Ingeniería
+## Engineering Metrics & Guarantees
 
-| Dimensión | Capacidad Verificada | Sistemas de Referencia |
+| Dimension | Verified Capability | Reference Systems |
 | :--- | :--- | :--- |
-| **Cobertura y CI/CD** | Suites automatizadas en **GitHub Actions** (`.NET 9`, `Blazor`, `Angular 19`, `React 19 / Vitest`, `Flutter 3`) + **Playwright E2E** | `OpsCore`, `PulseTrack`, `FieldSync`, `FinOpsCore`, `DocIntel` |
-| **Observabilidad de Producción** | Instrumentación **OpenTelemetry** (`/metrics` Prometheus), dashboards **Grafana** aprovisionados, SLO Burn-Rate y alertas **Z-Score** | `PulseTrack`, `OpsCore`, `FieldSync` |
-| **Integridad SQL Server** | Scripts `.sql` **2x idempotentes**, vistas indexadas, transacciones ACID y batching concurrente con **TVP** | `OpsCore`, `PulseTrack`, `FieldSync`, `FinOpsCore` |
-| **Throughput (Pipelining TCP)** | **35,152 ops/sec** (~28 µs/op en lotes de 50,000 comandos) con cero dependencias externas | `RESP Key-Value Engine` |
-| **Análisis Estático y Seguridad** | Recorrido AST en *TypeScript Compiler API* y reportes **OASIS SARIF v2.1.0** para PRs y LLMs | `Vigía` & `AgentGuard` |
+| **Coverage & CI/CD** | Automated **GitHub Actions** pipelines (`.NET 9`, `Blazor`, `Angular 19`, `React 19 / Vitest`, `Flutter 3`) + **Playwright E2E** | `OpsCore`, `PulseTrack`, `FieldSync`, `FinOpsCore`, `DocIntel` |
+| **Production Observability** | **OpenTelemetry** instrumentation (`/metrics` Prometheus), provisioned **Grafana** dashboards, SLO Burn-Rate, and **Z-Score** alerts | `PulseTrack`, `OpsCore`, `FieldSync` |
+| **SQL Server Integrity** | **2x idempotent** `.sql` scripts, indexed views, ACID transactions, and concurrent **TVP** batching | `OpsCore`, `PulseTrack`, `FieldSync`, `FinOpsCore` |
+| **Throughput (TCP Pipelining)** | **35,152 ops/sec** (~28 µs/op across 50,000-command batches) with zero external dependencies | `RESP Key-Value Engine` |
+| **Static Analysis & Security** | AST traversal via *TypeScript Compiler API* and **OASIS SARIF v2.1.0** reports for PRs and LLM pipelines | `Vigía` & `AgentGuard` |
 
 ---
 
-## Contacto Profesional
+## Professional Contact
 
-Disponible para oportunidades como **Senior Software Engineer**, **Full-Stack Developer (.NET / C# / Blazor / Angular / React)** o **Mobile Engineer (Flutter)** en equipos enfocados en arquitectura limpia, rendimiento y escalabilidad.
+Open to opportunities as a **Senior Software Engineer**, **Full-Stack Developer (.NET / C# / Blazor / Angular / React)**, or **Mobile Engineer (Flutter)** on teams focused on clean architecture, performance, and scalability.
 
 - **Email:** [eduardo_maytorenar@outlook.com](mailto:eduardo_maytorenar@outlook.com)
 - **LinkedIn:** [linkedin.com/in/eduardo-maytorena](https://www.linkedin.com/in/eduardo-maytorena)
-- **Portafolio:** [eduardomr1.github.io](https://eduardomr1.github.io)
+- **Portfolio:** [eduardomr1.github.io](https://eduardomr1.github.io)
 - **GitHub:** [github.com/Eduardomr1](https://github.com/Eduardomr1)
-- **Ubicación:** Culiacán, Sinaloa, México (MST / UTC-7) — *Remoto, Híbrido o Presencial*
-- **Idiomas:** Español (Nativo) · Inglés (Profesional técnico)
+- **Location:** Culiacán, Sinaloa, Mexico (MST / UTC-7) — *Remote, Hybrid, or On-site*
+- **Languages:** Spanish (Native) · English (Professional Technical)
 
 ---
 
@@ -108,12 +108,12 @@ Disponible para oportunidades como **Senior Software Engineer**, **Full-Stack De
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Eduardomr1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=60a5fa&text_color=94a3b8">
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Eduardomr1&show_icons=true&theme=default&hide_border=true&bg_color=f8fafc&title_color=0284c7&icon_color=2563eb&text_color=475569">
-  <img src="https://github-readme-stats.vercel.app/api?username=Eduardomr1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Estadísticas de GitHub de Eduardo Maytorena" width="49%">
+  <img src="https://github-readme-stats.vercel.app/api?username=Eduardomr1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Eduardo Maytorena's GitHub Stats" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Eduardomr1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=94a3b8">
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Eduardomr1&layout=compact&theme=default&hide_border=true&bg_color=f8fafc&title_color=0284c7&text_color=475569">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eduardomr1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Lenguajes principales" width="49%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eduardomr1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" width="49%">
 </picture>
 
 </div>
